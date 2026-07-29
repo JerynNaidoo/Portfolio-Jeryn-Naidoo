@@ -24,7 +24,7 @@ const Footer = () => {
             </p>
 
             <a 
-                href="mailto:jerynnaidoo@gmail.com">
+                href="mailto:18naidjer@gmail.com">
                     <ShimmerButton 
                         title='Let&apos;s get in touch'
                         icon={<FaLocationArrow />}
