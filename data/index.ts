@@ -76,6 +76,7 @@ export const projects = [
     img: "/Dead_Horizon.png",
     iconLists: ["/c++.png", "/raylibtech_main.png"],
     link: "https://github.com/JerynNaidoo/Dead-Horizon.git",
+    directory: "View Github",
   },
   {
     id: 2,
@@ -84,6 +85,7 @@ export const projects = [
     img: "/Essay_Grading.png",
     iconLists: ["/NLTK.png", "/Pandas.png", "/NumPy.png", "/Matplotlib.png", "/Seaborn.svg", "/Sklearn.png"],
     link: "https://colab.research.google.com/drive/1wkVnDrxm_B5nDAzSK8B2sT37y4xxtk8c?usp=sharing",
+    directory: "View Colab Notebook",
   },
   {
     id: 3,
@@ -92,6 +94,7 @@ export const projects = [
     img: "/Quickdraw.png",
     iconLists: ["/Unity.png", "/C#.png"],
     link: "https://github.com/JerynNaidoo/Quickdraw.git",
+    directory: "View Github",
   },
   {
     id: 4,
@@ -100,6 +103,34 @@ export const projects = [
     img: "/Portfolio.png",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/Aceternity.png", "/React.png"],
     link: "https://github.com/JerynNaidoo/Portfolio-Jeryn-Naidoo.git",
+    directory: "View Github",
+  },
+  {
+    id: 5,
+    title: "Multi-Agent Reinforcement Learning For Autonomous Air Traffic Control",
+    des: "A Multi-Agent Reinforcement Learning (MARL) environment for air traffic management, conflict detection, and resolution. This project extends the BlueSky-Gym wrapper to support multi-aircraft control and coordination using deep reinforcement learning policies.",
+    img: "/MARL.png",
+    iconLists: [],
+    link: "https://github.com/JerynNaidoo/MARL-SimulatorEnvironment.git",
+    directory: "View Github",
+  },
+  {
+    id: 6,
+    title: "Cardiovascular Disease Risk Predict",
+    des: "Led data preprocessing and decision tree modeling for a four-member cardiovascular disease screening project. Cleaned and prepared tens of thousands of patient records through physiological consistency checks, outlier filtering, categorical encoding, and leakage-free scaling, then tuned the model using stratified cross-validation. Evaluated decision tree, support vector machine, and ensemble models on unseen patient data alongside explainability and statistical testing, achieving solid predictive performance and high ensemble precision.",
+    img: "/Cardio.png",
+    iconLists: [],
+    link: "https://colab.research.google.com/drive/11ih2g0jaiZdx_6tPBz37LCiC4B-tvPUL?usp=sharing",
+    directory: "View Colab Notebook",
+  },
+  {
+    id: 7,
+    title: "Single-Qubit Quantum Data Re-uploading Classifier",
+    des: "Implemented and analytically verified a single-qubit data re-uploading classifier across one to three layers with a small set of parameters in PennyLane, matching exact unitary matrix derivations to state-vector simulations within machine precision. Benchmarked non-linear circular classification against parameter-matched classical baselines, demonstrating substantially higher test accuracy. Also evaluated mean squared error versus fidelity loss functions alongside noisy quantum hardware constraints, including finite-shot scaling, depolarising decay, and coherent gate errors.",
+    img: "/Quantum-2.png",
+    iconLists: [],
+    link: "https://colab.research.google.com/drive/1xHM0uXn89aRWFnkOUVH3M5Jen3SfD8Ld?usp=sharing",
+    directory: "View Colab Notebook",
   },
 ];
 

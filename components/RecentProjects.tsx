@@ -17,7 +17,7 @@ const RecentProjects = () => {
         </h1>
         <div className='flex flex-wrap items-center justify-center p-4 gap-x-24 gap-y-8 mt-10'>
             {
-              projects.map(( { id, title, des, img, iconLists, link}) => (
+              projects.map(( { id, title, des, img, iconLists, link, directory}) => (
 
                     <div key={id} className='sm:h-164 h-128 lg:min-h-130 flex items-center justify-center sm:w-142.5 w-[80vw]'>
                         <PinContainer
@@ -40,7 +40,7 @@ const RecentProjects = () => {
                                 {title}
                             </h1>
 
-                            <p className='lg:text-xl lg:font-normal font-light text-sm line-clamp-2'>
+                            <p className='lg:text-xl lg:font-normal font-light text-sm line-clamp-4'>
                                 {des}
                             </p>
 
@@ -63,7 +63,7 @@ const RecentProjects = () => {
 
                                 <div className='flex justify-center items-center'>
                                     <p className='flex lg:text-xl md:text-xs text-sm text-purple'>
-                                        Check Live Site
+                                        {directory}
                                         <FaLocationArrow  className='ms-3' color='#CBACF9'/>
                                     </p>
                                 </div>
